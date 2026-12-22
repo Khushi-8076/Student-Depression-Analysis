@@ -32,6 +32,7 @@ This project focuses on analyzing student depression data to identify patterns a
 - Dashboard-Screenshots: Dashboard previews.
 
 ## Dashboard
+[Dashboard 1] <img width="1920" height="1080" alt="Student Depression Deshboard" src="https://github.com/user-attachments/assets/ef562645-ebfe-4868-b2a3-40922a5e9a68" />
 
 ## Author
 Khushi
